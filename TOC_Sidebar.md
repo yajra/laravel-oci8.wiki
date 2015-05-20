@@ -21,10 +21,7 @@
 
 ---
 
-##### Change Logs
-- [Change Logs]()
-
----
-
-##### Credits
+##### Others
+- [Support](Support)
+- [Change Logs](https://github.com/yajra/laravel-oci8/blob/master/changelog.md)
 - [Credits](Credits)
