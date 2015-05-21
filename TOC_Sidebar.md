@@ -12,6 +12,8 @@
 - [Oracle Blob](Oracle-Blob)
 - [Oracle Sequence](Oracle-Sequence)
 - [Oracle Trigger](Oracle-Trigger)
+- [Oracle Function](Oracle-Function)
+- [Oracle Procedure](Oracle-Procedure)
 - [Date Formatting](Date-Formatting)
 
 ---
