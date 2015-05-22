@@ -11,6 +11,11 @@ END;
 
 **PHP**
 ```php
+// via Query Builder
+$result = DB::selectOne("select myfunc(2) as value from dual");
+return $result->value; // prints 6
+
+// via PDO
 $pdo = DB::getPdo();
 $x = 2;
 
