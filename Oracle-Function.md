@@ -24,5 +24,5 @@ $stmt->bindParam(':y', $y);
 $stmt->bindParam(':x', $x);
 $stmt->execute();
 
-return $x; // prints 6
+return $y; // prints 6
 ```
