@@ -1,15 +1,16 @@
 ###Oracle Stored Procedure
+Before running the PHP program, create a stored procedure in SQL*Plus or SQL Developer:
 
+**SQL**
+```sql
+CREATE OR REPLACE PROCEDURE myproc(p1 IN NUMBER, p2 OUT NUMBER) AS
+BEGIN
+    p2 := p1 * 2;
+END;
+```
+
+**PHP**
 ```php
-/*
-  Before running the PHP program, create a stored procedure in
-  SQL*Plus or SQL Developer:
-
-  CREATE OR REPLACE PROCEDURE myproc(p1 IN NUMBER, p2 OUT NUMBER) AS
-  BEGIN
-      p2 := p1 * 2;
-  END;
-*/
 $pdo = DB::getPdo();
 $p1 = 8;
 
