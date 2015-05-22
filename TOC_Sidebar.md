@@ -14,6 +14,7 @@
 - [Oracle Trigger](Oracle-Trigger)
 - [Oracle Function](Oracle-Function)
 - [Oracle Procedure](Oracle-Procedure)
+- [Oracle Cursor](Oracle-Cursor)
 - [Date Formatting](Date-Formatting)
 
 ---
