@@ -1,24 +1,23 @@
 ###Oracle Function
+Before running the PHP program, create a stored function in SQL*Plus or SQL Developer:
 
+**SQL**
+```sql
+CREATE OR REPLACE FUNCTION myfunc(p IN NUMBER) RETURN NUMBER AS
+BEGIN
+    RETURN p * 3;
+END;
+```
+
+**PHP**
 ```php
-    /*
-      Before running the PHP program, create a stored function in
-      SQL*Plus or SQL Developer:
+$pdo = DB::getPdo();
+$y = 2;
 
-      CREATE OR REPLACE FUNCTION myfunc(p IN NUMBER) RETURN NUMBER AS
-      BEGIN
-          RETURN p * 3;
-      END;
-    */
-    DB::transaction(function($conn) {
-        $pdo = $conn->getPdo();
-        $y = 2;
+$stmt = $pdo->prepare("begin :y := myfunc(:x); end;");
+$stmt->bindParam(':y', $x);
+$stmt->bindParam(':x', $y);
+$stmt->execute();
 
-        $stmt = $pdo->prepare("begin :y := myfunc(:x); end;");
-        $stmt->bindParam(':y', $x);
-        $stmt->bindParam(':x', $y);
-        $stmt->execute();
-
-        dd($x); // prints 6
-    });
+return $x; // prints 6
 ```
