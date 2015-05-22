@@ -12,11 +12,11 @@ END;
 **PHP**
 ```php
 $pdo = DB::getPdo();
-$y = 2;
+$x = 2;
 
 $stmt = $pdo->prepare("begin :y := myfunc(:x); end;");
-$stmt->bindParam(':y', $x);
-$stmt->bindParam(':x', $y);
+$stmt->bindParam(':y', $y);
+$stmt->bindParam(':x', $x);
 $stmt->execute();
 
 return $x; // prints 6
