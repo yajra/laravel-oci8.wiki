@@ -1,9 +1,9 @@
-Updating Blob directly using OracleEloquent
+### Updating Blob directly using OracleEloquent
 
-On your model, just add use yajra\Oci8\Eloquent\OracleEloquent as Eloquent; and define the fields that are blob via protected $binaries = [];
+On your model, just add `use yajra\Oci8\Eloquent\OracleEloquent as Eloquent`; and define the fields that are blob via `protected $binaries = [];`
 
 Example Model:
-
+```php
 use yajra\Oci8\Eloquent\OracleEloquent as Eloquent;
 
 class Post extends Eloquent {
@@ -16,11 +16,13 @@ class Post extends Eloquent {
     protected $sequence = null;
 
 }
+```
 Usage:
 
+```php
 Route::post('save-post', function()
 {
-    $post = new Post;
+    $post = new Post;`
     $post->title            = Input::get('title');
     $post->company_id       = Auth::user()->company->id;
     $post->slug             = Str::slug(Input::get('title'));
@@ -28,4 +30,6 @@ Route::post('save-post', function()
     $post->content          = Input::get('content');
     $post->save();
 });
-Limitation: Saving multiple records with a blob field like Post::insert($posts) is not yet supported!
+```
+
+> Limitation: Saving multiple records with a blob field like Post::insert($posts) is not yet supported!
