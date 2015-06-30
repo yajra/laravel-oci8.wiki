@@ -9,6 +9,7 @@
 - [Starter Kit](Starter-Kit)
 - [Oracle Homestead](Oracle-Homestead)
 - [Auto-Increment Support](Auto-Increment-Support)
+- [Oracle Eloquent](Oracle-Eloquent)
 - [Oracle Blob](Oracle-Blob)
 - [Oracle Sequence](Oracle-Sequence)
 - [Oracle Trigger](Oracle-Trigger)
