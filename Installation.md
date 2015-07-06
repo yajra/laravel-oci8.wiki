@@ -26,5 +26,19 @@ Then setup a valid database configuration using the driver `oracle`. Configure y
 )
 ```
 
+> If your database uses SERVICE NAME alias, use the config below:
+```php
+'oracle' => array(
+    'driver' => 'oracle',
+    'host' => 'oracle.host',
+    'port' => '1521',
+    'database' => 'xe',
+    'service_name' => 'sid_alias',
+    'username' => 'hr',
+    'password' => 'hr',
+    'charset' => '',
+    'prefix' => '',
+)
+```
 
 And run your laravel installation...
