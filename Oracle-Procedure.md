@@ -21,3 +21,21 @@ $stmt->execute();
 
 return $p2; // prints 16
 ```
+
+###Stored Procedure Example based on this article:
+http://www.navioo.com/php/tutorials/Array_Binding_and_PLSQL_Bulk_Processing_863.html
+```php
+    $a = array('abc', 'def', 'ghi', 'jkl');
+    $pdo = DB::getPdo();
+    $stmt = $pdo->prepare("begin mypkg.myinsproc(:p1); end;");
+    $stmt->bindParam(':p1', $a, PDO::PARAM_STR, count($a));
+    $stmt->execute();
+
+    $numelems = 20;
+    $r = [];
+    $stmt = $pdo->prepare("begin mypkg.myselproc(:p1, :n); end;");
+    $stmt->bindParam(':p1', $r, PDO::PARAM_STR, $numelems);
+    $stmt->bindParam(':n', $numelems);
+    $stmt->execute();
+    var_dump($r); // print the array
+```
