@@ -7,7 +7,7 @@ Open your terminal / command prompt:
 Once Composer has installed or updated your packages you need to register the service provider. Open up `config/app.php` and find the `providers` key and add:
 
 ```php
-'yajra\Oci8\Oci8ServiceProvider'
+'Yajra\Oci8\Oci8ServiceProvider'
 ```
 
 Then setup a valid database configuration using the driver `oracle`. Configure your connection as usual with:
