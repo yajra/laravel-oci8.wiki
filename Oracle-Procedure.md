@@ -1,7 +1,7 @@
 ###Oracle Stored Procedure
 Before running the PHP program, create a stored procedure in SQL*Plus or SQL Developer:
 
-**SQL**
+**CREATING PROCEDURE - PLAIN SQL**
 ```sql
 CREATE OR REPLACE PROCEDURE myproc(p1 IN NUMBER, p2 OUT NUMBER) AS
 BEGIN
@@ -9,7 +9,22 @@ BEGIN
 END;
 ```
 
-**PHP**
+**CREATING PROCEDURE - ELOQUENT MIGRATIONS**
+```
+    public function up()
+    {
+        $procedure = "
+            CREATE OR REPLACE PROCEDURE myproc(p1 IN NUMBER, p2 OUT NUMBER) AS
+            BEGIN
+                p2 := p1 * 2;
+            END;
+        ";
+
+        DB::connection()->getPdo()->exec($procedure);
+    }
+```
+
+**RUNNING THE PROCEDURE**
 ```php
 $pdo = DB::getPdo();
 $p1 = 8;
