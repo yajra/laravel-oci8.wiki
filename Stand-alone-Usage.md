@@ -1,13 +1,13 @@
 ###Using the package outside of Laravel
 
-- add `"yajra/laravel-oci8": "~2.0"` on your composer then run `composer install`
+- add `"yajra/laravel-oci8": "5.2.*"` on your composer then run `composer install`
 - create `database.php` and add the code below
 ```php
 require 'vendor/autoload.php';
 
 use Illuminate\Database\Capsule\Manager as Capsule;
-use yajra\Oci8\Connectors\OracleConnector;
-use yajra\Oci8\Oci8Connection;
+use Yajra\Oci8\Connectors\OracleConnector;
+use Yajra\Oci8\Oci8Connection;
 
 $capsule = new Capsule;
 
