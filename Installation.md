@@ -2,7 +2,7 @@
 
 Open your terminal / command prompt:
 - change directory to your project `cd /path/to/laravel`
-- execute `composer require yajra/laravel-oci8:~4.0`
+- execute `composer require yajra/laravel-oci8:"5.2.*"`
 
 Once Composer has installed or updated your packages you need to register the service provider. Open up `config/app.php` and find the `providers` key and add:
 
@@ -20,21 +20,23 @@ $ php artisan vendor:publish --tag=oracle
 > Note: For [Laravel Lumen configuration](http://lumen.laravel.com/docs/configuration#configuration-files), make sure you have a `config/database.php` file on your project and append the configuration below:
 
 ```php
-'oracle' => array(
-    'driver' => 'oracle',
-    'host' => 'oracle.host',
-    'port' => '1521',
-    'database' => 'xe',
-    'username' => 'hr',
-    'password' => 'hr',
-    'charset' => 'AL32UTF8',
-    'prefix' => '',
-)
+    'oracle' => [
+        'driver'        => 'oracle',
+        'tns'           => env('DB_TNS', ''),
+        'host'          => env('DB_HOST', ''),
+        'port'          => env('DB_PORT', '1521'),
+        'database'      => env('DB_DATABASE', ''),
+        'username'      => env('DB_USERNAME', ''),
+        'password'      => env('DB_PASSWORD', ''),
+        'charset'       => env('DB_CHARSET', 'AL32UTF8'),
+        'prefix'        => env('DB_PREFIX', ''),
+        'prefix_schema' => env('DB_SCHEMA_PREFIX', ''),
+    ],
 ```
 
 > If your database uses SERVICE NAME alias, use the config below:
 ```php
-'oracle' => array(
+'oracle' => [
     'driver' => 'oracle',
     'host' => 'oracle.host',
     'port' => '1521',
@@ -44,7 +46,7 @@ $ php artisan vendor:publish --tag=oracle
     'password' => 'hr',
     'charset' => '',
     'prefix' => '',
-)
+]
 ```
 
 And run your laravel installation...
