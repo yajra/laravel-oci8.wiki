@@ -1,10 +1,10 @@
 ### Updating Blob directly using OracleEloquent
 
-On your model, just add `use yajra\Oci8\Eloquent\OracleEloquent as Eloquent`; and define the fields that are blob via `protected $binaries = [];`
+On your model, just add `use Yajra\Oci8\Eloquent\OracleEloquent as Eloquent`; and define the fields that are blob via `protected $binaries = [];`
 
 Example Model:
 ```php
-use yajra\Oci8\Eloquent\OracleEloquent as Eloquent;
+use Yajra\Oci8\Eloquent\OracleEloquent as Eloquent;
 
 class Post extends Eloquent {
 
