@@ -44,7 +44,7 @@ On your model, just add `use yajra\Oci8\Eloquent\OracleEloquent as Eloquent;` an
 *Example Model:*
 
 ```php
-use yajra\Oci8\Eloquent\OracleEloquent as Eloquent;
+use Yajra\Oci8\Eloquent\OracleEloquent as Eloquent;
 
 class Post extends Eloquent {
 
