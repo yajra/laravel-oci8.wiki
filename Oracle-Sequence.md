@@ -18,7 +18,7 @@ $sequence->exists('seq_name');
 
 ##Incrementing Model using custom Sequence (available on v5.2.2++)
 Since v5.2.2, we can now use a custom sequence to automatically increment our primary key without the need of a trigger.
-To use this, just simple add a `public $sequence = 'sequence_name` on your model and the package will automatically get the sequence value and assign to your primary key.
+To use it, just simply add a `public $sequence = 'sequence_name` on your model and the package will automatically get the sequence value and assign to your primary key.
 
 This feature will address issues where tables and sequence already exists on your project.
 ###Usage
