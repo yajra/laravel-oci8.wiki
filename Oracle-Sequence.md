@@ -1,5 +1,5 @@
 
-##Sequence
+##Oracle Sequence
 Oracle Sequence can be loaded via `DB::getSequence()`.
 ```php
 $sequence = DB::getSequence();
@@ -33,3 +33,4 @@ $producer->save();
 
 dump($producer->id); // should be 1 if this is the first entry.
 ```
+>NOTE: This feature is only applicable on Eloquent Models. When using Query Builder, you have to manually set the sequence next value on your incrementing column.
