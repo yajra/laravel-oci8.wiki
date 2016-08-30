@@ -55,13 +55,13 @@ return $p2; // prints 16
 
 **Running the Procdure with shortcut Method**
 ```php
-        $procedureName = 'youpackagename.yourprocedurename';
+$procedureName = 'youpackagename.yourprocedurename';
 
-        $bindings = [
-            'user_id'  => $cid,
-        ];
+$bindings = [
+    'user_id'  => $cid,
+];
 
-        $result = DB::executeProcedure($procedureName, $bindings);
+$result = DB::executeProcedure($procedureName, $bindings);
 
-        dd($result);
+dd($result);
 ```
