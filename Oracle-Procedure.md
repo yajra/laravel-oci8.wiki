@@ -58,7 +58,7 @@ return $p2; // prints 16
 $procedureName = 'youpackagename.yourprocedurename';
 
 $bindings = [
-    'user_id'  => $cid,
+    'user_id'  => $id,
 ];
 
 $result = DB::executeProcedure($procedureName, $bindings);
