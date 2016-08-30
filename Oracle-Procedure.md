@@ -40,7 +40,7 @@ END;
     }
 ```
 
-**Running the Procedure Manual Way**
+**Running procedure the manual way**
 ```php
 $pdo = DB::getPdo();
 $p1 = 8;
@@ -53,7 +53,7 @@ $stmt->execute();
 return $p2; // prints 16
 ```
 
-**Running the Procdure with shortcut Method**
+**Running procdure with shortcut method**
 ```php
 $procedureName = 'youpackagename.yourprocedurename';
 
