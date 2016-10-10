@@ -53,7 +53,7 @@ $stmt->execute();
 return $p2; // prints 16
 ```
 
-**Running procdure with shortcut method**
+**Running procedure with shortcut method**
 ```php
 $procedureName = 'youpackagename.yourprocedurename';
 
